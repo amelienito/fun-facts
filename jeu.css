@@ -162,12 +162,12 @@ html[data-typo="instrument"] .reponses { font-size: calc(var(--titre-taille) * 0
 @keyframes rep-doigt { 50% { transform: translateY(-5px); } }
 .fini + .rep-aide { display: none; }
 @media (prefers-reduced-motion: reduce) { .reponses:not(.fini) .rep, .rep-aide i { animation: none; } }
-.liant { opacity: 0.5; font-weight: 400; }
+.liant { opacity: 0.62; font-weight: 400; }
 .rep-groupe { white-space: nowrap; }
 .rep-groupe .rep { white-space: normal; }
 sup { font-size: 0.6em; line-height: 0; vertical-align: 0.7em; }
 .fini .rep { cursor: default; background: none; box-shadow: none; }
-.fini .rep.barre { opacity: 0.32; text-decoration: line-through; text-decoration-thickness: 0.09em; }
+.fini .rep.barre { opacity: 0.45; text-decoration: line-through; text-decoration-thickness: 0.09em; }
 .fini .rep.bon { background: var(--texte); color: var(--fond); padding: 0 0.16em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .fini .rep.choisi.barre { opacity: 0.6; }
 .secoue { animation: secoue 0.42s; }
